@@ -1,6 +1,6 @@
 # Reglas para Claude
 
-Español de México, directo y corto.
+Respuestas a Charles: español de México, directas y cortas. README y docs: completos y profesionales, para quien los lea.
 
 ## Qué es
 Config Klipper (printer.cfg, macros, KAMP, Moonraker, crowsnest) de una Ender 3 V2 con Manta E3EZ, Micro Swiss NG y BLTouch. **Archivado:** la impresora se vendió en nov 2026; es solo referencia. No lo actualices salvo que Charles lo pida.
